@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v1.1.0 | [`v1.1.0`](https://github.com/chainguard-actions/articulate-actions-markdownlint/tree/v1.1.0) | [`17b8abe`](https://github.com/articulate/actions-markdownlint/commit/17b8abe7407cd17590c006ecc837c35e1ac3ed83) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v1.1.0 | [`v1.1.0`](https://github.com/chainguard-actions/articulate-actions-markdownlint/tree/v1.1.0) | [`17b8abe`](https://github.com/articulate/actions-markdownlint/commit/17b8abe7407cd17590c006ecc837c35e1ac3ed83) | [`HARDENING.md`](https://github.com/chainguard-actions/articulate-actions-markdownlint/blob/v1.1.0/HARDENING.md) |
 
 ## Privacy
 
